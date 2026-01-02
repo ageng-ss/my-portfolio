@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>My Portfolio</title>
+		<link rel="stylesheet" href="styles.css">
+	</head>
+	<body>
+		<header class="site-header">
+			<div class="container header-inner">
+				<a class="brand" href="#">AS</a>
+				<button id="nav-toggle" class="nav-toggle" aria-expanded="false">☰</button>
+				<nav class="site-nav" id="site-nav">
+					<a href="#about">About</a>
+					<a href="#projects">Projects</a>
+					<a href="#skills">Skills</a>
+					<a href="#contact">Contact</a>
+				</nav>
+			</div>
+		</header>
+
+		<main>
+			<section class="hero">
+				<div class="container">
+					<h1>Hi, I'm Ageng Sulaksono</h1>
+					<p class="lead">Backend Developer & DevOps Engineer</p>
+					<!-- <p><a class="cta" href="#projects">See my work</a></p> -->
+					<!-- Replace the source with your video file at media/hero.mp4 or change path as needed -->
+					<video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="media/my-hero.png" aria-hidden="true" role="presentation">
+						<source src="media/my-hero.webm" type="video/webm">
+						<!-- <source src="media/my-hero.mp4" type="video/mp4"> -->
+						Your browser does not support HTML5 video.
+					</video>
+				</div>
+			</section>
+
+			<section id="about" class="container about">
+				<h2>About</h2>
+				<p>I’m a software developer who enjoys working across different areas of development. I’ve done fullstack work with <strong>Laravel</strong>, frontend with <strong>React</strong>, and mobile development using <strong>React Native</strong>. These days, I focus mostly on backend development using <strong>Golang</strong>. I’m also trusted to manage servers, deployments, and CI/CD pipelines using GitLab.</p>
+			</section>
+
+			<section id="projects" class="container projects">
+				<h2>Projects</h2>
+				<!-- Add data-auto-ms (ms) to configure autoplay interval and data-smooth-ms (ms) to tune the reset delay -->
+				<div class="carousel-wrap">
+					<button class="carousel-btn prev" aria-label="Previous slide">‹</button>
+					<div class="grid" data-auto-ms="2000" data-smooth-ms="1000">
+						<article class="card">
+							<div class="thumb">Fotokarakter</div>
+							<h3>Fotokarakter</h3>
+							<p>Participated in the Fotokarakter project, focusing on system maintenance and performance optimization. Contributed to improving backend reliability and ensuring smoother application performance in production.</p>
+							<p><a href="fotokarakter.com" class="button">View</a></p>
+						</article>
+						<article class="card">
+							<div class="thumb">Caready</div>
+							<h3>Caready</h3>
+							<p>Involved in the Caready project by managing servers and supporting infrastructure-related tasks. Assisted in creating and maintaining CI/CD scripts, ensuring reliable deployments and stable production environments.</p>
+							<p><a href="caready.co.id" class="button">View</a></p>
+						</article>
+						<article class="card">
+							<div class="thumb">BirdMobil</div>
+							<h3>BirdMobil</h3>
+							<p>Participated in the BirdMobil project, focusing on application maintenance and server-side support. Helped ensure system stability and addressed issues across both application and infrastructure layers.</p>
+							<p><a href="birdmobil.co.id" class="button">View</a></p>
+						</article>
+						<article class="card">
+							<div class="thumb">Tomazz</div>
+							<h3>Tomazz</h3>
+							<p>Contributed to the Tomazz project as a Backend Developer, handling backend maintenance and optimizations. Additionally, helped develop CI/CD scripts to improve deployment efficiency and system stability.</p>
+							<p><a href="tomazz.co.id" class="button">View</a></p>
+						</article>
+						<article class="card">
+							<div class="thumb">MSL</div>
+							<h3>MSL</h3>
+							<p>Worked as a Backend Developer on the MSL project, responsible for maintaining backend services and supporting deployment processes. Also assisted in creating and improving CI/CD deployment scripts to streamline release workflows.</p>
+							<p><a href="mslelang.co.id" class="button">View</a></p>
+						</article>
+					</div>
+					<button class="carousel-btn next" aria-label="Next slide">›</button>
+				</div>
+			</section>
+
+			<section id="skills" class="container skills">
+				<h2>My Skills</h2>
+				<!-- <p class="lead">A concise breakdown of my core strengths and tools I use day-to-day.</p> -->
+				<div class="skills-grid">
+					<div class="skill">
+						<h3>Backend</h3>
+						<ul class="skill-list">
+							<li><strong>Golang:</strong> API design, RESTful services</li>
+							<li><strong>Laravel:</strong> API design, RESTful services, MVC design</li>
+							<li><strong>Python:</strong> Simple scripts</li>
+							<li><strong>Databases:</strong> PostgreSQL, MySQL, MongoDB</li>
+						</ul>
+					</div>
+					<div class="skill">
+						<h3>DevOps</h3>
+						<ul class="skill-list">
+							<li><strong>CI/CD:</strong> GitLab CI Pipeline </li>
+							<li><strong>Docker:</strong> Containerization, orchestration</li>
+							<li><strong>Cloud Service:</strong> Alibaba Cloud Server, Google Cloud, AWS</li>
+							<li><strong>Kubernetes:</strong> Basic deployment and infrastructure, Logging, Monitoring, Scalling</li>
+						</ul>
+					</div>
+					<div class="skill">
+						<h3>Frontend</h3>
+						<ul class="skill-list">
+							<li><strong>HTML & CSS:</strong> Semantic, accessible markup, responsive layouts, CSS Grid/Flexbox</li>
+							<li><strong>JavaScript:</strong> ES6+, DOM, Fetch API, modular code, progressive enhancement</li>
+							<li><strong>Frameworks:</strong> React, React Native</li>
+						</ul>
+					</div>
+				</div>
+			</section>
+
+			<section id="contact" class="container contact">
+				<h2>Contact</h2>
+				<p>Want to work together? Email me at <a href="mailto:agengs501@gmail.com">agengs501@gmail.com</a>.</p>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<div class="container">
+				<small>&copy; <span id="year"></span> AS</small>
+			</div>
+		</footer>
+
+		<script src="script.js" defer></script>
+	</body>
+</html>
