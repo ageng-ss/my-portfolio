@@ -1,131 +1,706 @@
-<!doctype html>
+```html
+<!DOCTYPE html>
 <html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width,initial-scale=1" />
-		<title>My Portfolio</title>
-		<link rel="stylesheet" href="styles.css">
-	</head>
-	<body>
-		<header class="site-header">
-			<div class="container header-inner">
-				<a class="brand" href="#">AS</a>
-				<button id="nav-toggle" class="nav-toggle" aria-expanded="false">☰</button>
-				<nav class="site-nav" id="site-nav">
-					<a href="#about">About</a>
-					<a href="#projects">Projects</a>
-					<a href="#skills">Skills</a>
-					<a href="#contact">Contact</a>
-				</nav>
-			</div>
-		</header>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ageng's Portfolio</title>
+  <link rel="icon" type="image/png" href="media/favicon.png">
+  <meta
+    name="description"
+    content="Ageng Sulaksono — Software Engineer specializing in Backend, Fullstack Development, Cloud and DevOps.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- =========================
+    NAVBAR
+  ========================= -->
+  <header>
+    <div class="container navbar">
+      <a href="#" class="logo">
+        <img src="media/logo.png" alt="Ageng Sulaksono Logo" class="logo" height="40" width="40"/>
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <!-- =========================
+      HERO
+    ========================= -->
+    <section class="hero">
+      <!-- Background Video -->
+      <video
+        class="hero-video"
+        autoplay
+        muted
+        loop
+        playsinline
+      >
+        <source src="media/my-hero.webm" type="video/webm">
+      </video>
 
-		<main>
-			<section class="hero">
-				<div class="container">
-					<h1>Hi, I'm Ageng Sulaksono</h1>
-					<p class="lead">Backend Developer & DevOps Engineer</p>
-					<!-- <p><a class="cta" href="#projects">See my work</a></p> -->
-					<!-- Replace the source with your video file at media/hero.mp4 or change path as needed -->
-					<video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="media/my-hero.png" aria-hidden="true" role="presentation">
-						<source src="media/my-hero.webm" type="video/webm">
-						<!-- <source src="media/my-hero.mp4" type="video/mp4"> -->
-						Your browser does not support HTML5 video.
-					</video>
-				</div>
-			</section>
+      <!-- Dark Overlay -->
+      <div class="hero-overlay"></div>
 
-			<section id="about" class="container about">
-				<h2>About</h2>
-				<p>I’m a software developer who enjoys working across different areas of development. I’ve done fullstack work with <strong>Laravel</strong>, frontend with <strong>React</strong>, and mobile development using <strong>React Native</strong>. These days, I focus mostly on backend development using <strong>Golang</strong>. I’m also trusted to manage servers, deployments, and CI/CD pipelines using GitLab.</p>
-			</section>
+      <!-- Hero Content -->
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="status">
+            <span class="status-dot"></span>
+            Available for opportunities
+          </div>
+          <h1>
+            Software Engineer
+            <br>
+            building <span>scalable systems.</span>
+          </h1>
+          <p class="hero-description">
+            I'm Ageng Sulaksono, a Software Engineer specializing in
+            backend and fullstack development. I build reliable,
+            scalable and maintainable applications using modern
+            technologies.
+          </p>
+          <div class="buttons">
+              <a href="#projects" class="btn btn-primary">
+                View Projects →
+              </a>
+              <a href="#contact" class="btn btn-outline">
+                Contact Me
+              </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- =========================
+      ABOUT
+    ========================= -->
+    <section id="about">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-label">
+            01 — About Me
+          </div>
+          <h2 class="section-title">
+            More than just code.
+          </h2>
+          <p class="section-description">
+            A little story about my background, professional journey,
+            and the things I enjoy outside of work.
+          </p>
+        </div>
+        <div class="about-grid">
+          <!-- =========================
+            PHOTO SLIDER
+          ========================= -->
+          <div class="about-slider">
+            <div class="slide active">
+              <img src="media/about/about-1.jpg" alt="About 1">
+            </div>
+            <div class="slide">
+              <img src="media/about/about-2.jpg" alt="About 2">
+            </div>
+            <div class="slide">
+              <img src="media/about/about-3.jpg" alt="About 3">
+            </div>
+            <div class="slide">
+              <img src="media/about/about-4.jpg" alt="About 4">
+            </div>
+            <div class="slide">
+              <img src="media/about/about-5.jpg" alt="About 5">
+            </div>
+            <div class="slide">
+              <img src="media/about/about-6.jpg" alt="About 6">
+            </div>
+            <div class="slide">
+              <img src="media/about/about-7.jpg" alt="About 7">
+            </div>
+            <div class="slide">
+              <img src="media/about/about-8.jpg" alt="About 8">
+            </div>
+            <div class="slide">
+              <img src="media/about/about-9.jpg" alt="About 9">
+            </div>
+          </div>
+          <!-- =========================
+            ABOUT STORY
+          ========================= -->
+          <div class="about-story">
+            <!-- INTRO -->
+            <div class="about-intro">
+              <p>
+                Hi, I'm <strong>Ageng Sulaksono</strong>.
+              </p>
+              <p>
+                My journey started with a background in Mathematics,
+                and eventually led me into the world of software
+                engineering. I enjoy combining analytical thinking
+                with technology to solve real-world problems.
+              </p>
+            </div>
+            <!-- EDUCATION -->
+            <div class="about-block">
+              <div class="about-block-icon">
+                🎓
+              </div>
+              <div>
+                <span class="about-block-label">
+                  Education
+                </span>
+                <h3>
+                  Bachelor of Mathematics
+                </h3>
 
-			<section id="projects" class="container projects">
-				<h2>Projects</h2>
-				<!-- Add data-auto-ms (ms) to configure autoplay interval and data-smooth-ms (ms) to tune the reset delay -->
-				<div class="carousel-wrap">
-					<button class="carousel-btn prev" aria-label="Previous slide">‹</button>
-					<div class="grid" data-auto-ms="2000" data-smooth-ms="1000">
-						<article class="card">
-							<div class="thumb">Fotokarakter</div>
-							<h3>Fotokarakter</h3>
-							<p>Participated in the Fotokarakter project, focusing on system maintenance and performance optimization. Contributed to improving backend reliability and ensuring smoother application performance in production.</p>
-							<p><a href="https://fotokarakter.com" target="_blank" class="button">View</a></p>
-						</article>
-						<article class="card">
-							<div class="thumb">Caready</div>
-							<h3>Caready</h3>
-							<p>Involved in the Caready project by managing servers and supporting infrastructure-related tasks. Assisted in creating and maintaining CI/CD scripts, ensuring reliable deployments and stable production environments.</p>
-							<p><a href="https://caready.co.id" target="_blank" class="button">View</a></p>
-						</article>
-						<article class="card">
-							<div class="thumb">BirdMobil</div>
-							<h3>BirdMobil</h3>
-							<p>Participated in the BirdMobil project, focusing on application maintenance and server-side support. Helped ensure system stability and addressed issues across both application and infrastructure layers.</p>
-							<p><a href="https://birdmobil.co.id" target="_blank" class="button">View</a></p>
-						</article>
-						<article class="card">
-							<div class="thumb">Tomazz</div>
-							<h3>Tomazz</h3>
-							<p>Contributed to the Tomazz project as a Backend Developer, handling backend maintenance and optimizations. Additionally, helped develop CI/CD scripts to improve deployment efficiency and system stability.</p>
-							<p><a href="https://tomazz.co.id" target="_blank" class="button">View</a></p>
-						</article>
-						<article class="card">
-							<div class="thumb">MSL</div>
-							<h3>MSL</h3>
-							<p>Worked as a Backend Developer on the MSL project, responsible for maintaining backend services and supporting deployment processes. Also assisted in creating and improving CI/CD deployment scripts to streamline release workflows.</p>
-							<p><a href="https://mslelang.co.id" target="_blank" class="button">View</a></p>
-						</article>
-					</div>
-					<button class="carousel-btn next" aria-label="Next slide">›</button>
-				</div>
-			</section>
+                <p class="about-block-meta">
+                  Universitas Diponegoro (2014 — 2018)
+                </p>
 
-			<section id="skills" class="container skills">
-				<h2>My Skills</h2>
-				<!-- <p class="lead">A concise breakdown of my core strengths and tools I use day-to-day.</p> -->
-				<div class="skills-grid">
-					<div class="skill">
-						<h3>Backend</h3>
-						<ul class="skill-list">
-							<li><strong>Golang:</strong> API design, RESTful services</li>
-							<li><strong>Laravel:</strong> API design, RESTful services, MVC design</li>
-							<li><strong>Python:</strong> Simple scripts</li>
-							<li><strong>Databases:</strong> PostgreSQL, MySQL, MongoDB</li>
-						</ul>
-					</div>
-					<div class="skill">
-						<h3>DevOps</h3>
-						<ul class="skill-list">
-							<li><strong>CI/CD:</strong> GitLab CI Pipeline </li>
-							<li><strong>Docker:</strong> Containerization, orchestration</li>
-							<li><strong>Cloud Service:</strong> Alibaba Cloud Server, Google Cloud, AWS</li>
-							<li><strong>Kubernetes:</strong> Basic deployment and infrastructure, Logging, Monitoring, Scalling</li>
-						</ul>
-					</div>
-					<div class="skill">
-						<h3>Frontend</h3>
-						<ul class="skill-list">
-							<li><strong>HTML & CSS:</strong> Semantic, accessible markup, responsive layouts, CSS Grid/Flexbox</li>
-							<li><strong>JavaScript:</strong> ES6+, DOM, Fetch API, modular code, progressive enhancement</li>
-							<li><strong>Frameworks:</strong> React, React Native</li>
-						</ul>
-					</div>
-				</div>
-			</section>
+                <p>
+                  Studied Mathematics with a strong foundation
+                  in analytical thinking, problem solving and
+                  logical reasoning.
+                </p>
 
-			<section id="contact" class="container contact">
-				<h2>Contact</h2>
-				<p>Want to work together? Email me at <a href="mailto:agengs501@gmail.com">agengs501@gmail.com</a>.</p>
-			</section>
-		</main>
-
-		<footer class="site-footer">
-			<div class="container">
-				<small>&copy; <span id="year"></span> AS</small>
-			</div>
-		</footer>
-
-		<script src="script.js" defer></script>
-	</body>
+                <span class="achievement">
+                  Cum Laude
+                </span>
+                <span class="achievement2">
+                  Active in Organization
+                </span>
+              </div>
+            </div>
+            <!-- EXPERIENCE -->
+            <div class="about-block">
+              <div class="about-block-icon">
+                💻
+              </div>
+              <div>
+                <span class="about-block-label">
+                  Experience
+                </span>
+                <h3>
+                  Software Engineer
+                </h3>
+                <p class="about-block-meta">
+                  2018 — Present
+                </p>
+                <p>
+                  Started my professional journey in software
+                  engineering in 2018. Over the years, I've worked
+                  across backend, fullstack, cloud infrastructure
+                  and distributed systems.
+                </p>
+                <div class="tech-list">
+                  <span class="tech">Javascript</span>
+                  <span class="tech">Golang</span>
+                  <span class="tech">PHP / Laravel</span>
+                  <span class="tech">React</span>
+                  <span class="tech">React Native</span>
+                  <span class="tech">Phython</span>
+                  <span class="tech">Docker</span>
+                  <span class="tech">Kubernetes</span>
+                </div>
+              </div>
+            </div>
+            <!-- HOBBIES -->
+            <div class="about-block">
+              <div class="about-block-icon">
+                🏸
+              </div>
+              <div>
+                <span class="about-block-label">
+                  Outside of work
+                </span>
+                <h3>
+                  What I enjoy
+                </h3>
+                <p>
+                  When I'm not writing code, I enjoy spending
+                  time playing badminton, biking, exploring technology,
+                  and working on personal projects.
+                </p>
+                <div class="hobby-list">
+                  <span>🏸 Badminton</span>
+                  <span>🚴 Biking</span>
+                  <span>💻 Technology</span>
+                  <span>🚀 Biking</span>
+                  <span>📚 Learning</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- =========================
+        SKILLS
+    ========================= -->
+    <section id="skills">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-label">02 — Skills</div>
+          <h2 class="section-title">
+            Technologies I work with
+          </h2>
+          <p class="section-description">
+            A selection of technologies and tools that I use to
+            design, build and deploy software applications.
+          </p>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-icon">⚙️</div>
+            <h3>Backend Development</h3>
+            <p>
+              Building APIs, services and scalable backend
+              architectures.
+            </p>
+            <div class="tech-list">
+              <span class="tech">Golang</span>
+              <span class="tech">PHP</span>
+              <span class="tech">Laravel</span>
+              <span class="tech">REST API</span>
+              <span class="tech">Microservices</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">🖥️</div>
+            <h3>Frontend & Mobile</h3>
+            <p>
+              Developing responsive web and mobile applications.
+            </p>
+            <div class="tech-list">
+              <span class="tech">JavaScript</span>
+              <span class="tech">React</span>
+              <span class="tech">React Native</span>
+              <span class="tech">HTML</span>
+              <span class="tech">CSS</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">☁️</div>
+            <h3>Cloud & DevOps</h3>
+            <p>
+              Automating deployment and managing cloud-native
+              infrastructure.
+            </p>
+            <div class="tech-list">
+              <span class="tech">Docker</span>
+              <span class="tech">Kubernetes</span>
+              <span class="tech">Google Cloud / GCP</span>
+              <span class="tech">AWS</span>
+              <span class="tech">Alibaba Cloud</span>
+              <span class="tech">CI/CD</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">🗄️</div>
+            <h3>Database</h3>
+            <p>
+              Working with relational databases, caching and
+              distributed data systems.
+            </p>
+            <div class="tech-list">
+              <span class="tech">PostgreSQL</span>
+              <span class="tech">MySQL</span>
+              <span class="tech">MongoDB</span>
+              <span class="tech">Redis</span>
+              <span class="tech">Elasticsearch</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">📨</div>
+            <h3>Messaging & Streaming</h3>
+            <p>
+              Building event-driven systems and asynchronous
+              processing.
+            </p>
+            <div class="tech-list">
+              <span class="tech">Kafka</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">🔧</div>
+            <h3>Engineering Tools</h3>
+            <p>
+              Tools that support development, monitoring and
+              production operations.
+            </p>
+            <div class="tech-list">
+              <span class="tech">Ubuntu</span>
+              <span class="tech">Git</span>
+              <span class="tech">GitLab</span>
+              <span class="tech">Nginx</span>
+              <span class="tech">OpenTelemetry</span>
+              <span class="tech">Signoz</span>
+              <span class="tech">Sentry</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- =========================
+      EXPERIENCE
+    ========================= -->
+    <section id="experience">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-label">03 — Experience</div>
+          <h2 class="section-title">
+            My professional journey
+          </h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+          <div class="timeline-dot"></div>
+            <div class="timeline-date">
+              2025 — Present
+            </div>
+            <h3>Senior Software Engineer</h3>
+            <div class="timeline-company">
+              <strong>PT Mooselab Inovasi Teknologi</strong>
+              Backend / Fullstack Engineering / Cloud & DevOps
+            </div>
+            <p>
+              Designing and developing backend services,
+              REST APIs and scalable applications. Working
+              with Golang, PHP, PostgreSQL, Redis, Kafka,
+              AWS, GCP, Alibaba Cloud, Docker and Kubernetes.
+              Reviewing code to ensure quality to best practices
+            </p>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">
+              2019 — 2025
+            </div>
+            <h3>Software Engineer</h3>
+            <div class="timeline-company">
+              <strong>PT Kode Inovasi Teknologi</strong>
+              Backend / Fullstack Engineering
+            </div>
+            <p>
+              Designing and developing backend services,
+              REST APIs and scalable applications. Working
+              with Golang, PHP/Laravel, React, React Native, 
+              PostgreSQL, Redis, Kafka, Docker and Kubernetes.
+            </p>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">
+              2018 — 2019
+            </div>
+            <h3>Frontend Engineer</h3>
+            <div class="timeline-company">
+              <strong>PT Satunol Mikrosistem</strong>
+              Web Application Development
+            </div>
+            <p>
+              Maintenance web applications JavaScript and React.
+              Participated in application deployment and
+              infrastructure management.
+            </p>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">
+              2018 — 2018
+            </div>
+            <h3>Started Software Engineering</h3>
+            <div class="timeline-company">
+              <strong>PT Xsis Mitra Utama</strong>
+              Fullstack Software Development
+            </div>
+            <p>
+              Started my journey in software engineering,
+              focusing on web development, programming
+              fundamentals and backend development.
+            </p>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">
+              2018 — 2018
+            </div>
+            <h3>Private Teacher</h3>
+            <div class="timeline-company">
+              <strong>Mitra Pelajar Pamulang</strong>
+              <span>Mathematics Teacher</span>
+            </div>
+            <p>
+              Started my professional journey after graduating with a
+              Bachelor's degree in Mathematics. Worked as a private tutor
+              for approximately one month, teaching mathematics and
+              helping students develop their problem-solving and
+              analytical skills.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- =========================
+      PROJECTS
+    ========================= -->
+    <section id="projects">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-label">04 — Projects</div>
+          <h2 class="section-title">
+            Selected projects
+          </h2>
+          <p class="section-description">
+            Some of the projects and systems I've worked on, 
+            both collaboratively as part of a team and independently.
+          </p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-image">
+              <img src="media/project/performetrics.png" alt="Performetrics Project" class="project-image-content"/>
+            </div>
+            <div class="project-content">
+              <div class="project-type blue">HR Management</div>
+              <h3>Performetrics</h3>
+              <p>
+                An HR management application designed to help companies 
+                manage employees through engagement surveys 
+                to measure employee satisfaction, 
+                Objectives and Key Results (OKRs) to track business 
+                and marketing performance, attendance management, 
+                as well as employee appraisals and feedback.
+                My first application from the ground up as part of a development team
+              </p>
+              <div class="tech-list">
+                <span class="tech">Laravel</span>
+                <span class="tech">PHP</span>
+                <span class="tech">jQuery</span>
+                <span class="tech">MySQL</span>
+                <span class="tech">Redis</span>
+                <span class="tech">Ubuntu</span>
+                <span class="tech">Supervisor</span>
+                <span class="tech">Cron</span>
+              </div>
+              <div class="project-links">
+                <a href="https://performetrics.id/" target="_blank">
+                  Go to Web ↗
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-image">
+              <img src="media/project/fk.png" alt="FK Project" class="project-image-content"/>
+            </div>
+            <div class="project-content">
+              <div class="project-type green">Character Online Test</div>
+              <h3>Fotokarakter</h3>
+              <p>
+                A personality assessment application that helps users 
+                discover their personal characteristics through a series of questions. 
+                I worked on maintaining and developing the application 
+                as a Fullstack Software Engineer.
+                <br/>
+                <br/>
+                <br/>
+                <br/>
+              </p>
+              <div class="tech-list">
+                <span class="tech">Laravel</span>
+                <span class="tech">PHP</span>
+                <span class="tech">jQuery</span>
+                <span class="tech">MySQL</span>
+                <span class="tech">Redis</span>
+                <span class="tech">Ubuntu</span>
+                <span class="tech">Supervisor</span>
+                <span class="tech">Cron</span>
+              </div>
+              <div class="project-links">
+                <a href="https://fotokarakter.com/" target="_blank">
+                  Go to Web ↗
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-image">
+              <img src="media/project/telenursing.png" alt="Telenursing Project" class="project-image-content"/>
+            </div>
+            <div class="project-content">
+              <div class="project-type white">Medical</div>
+              <h3>Telenursing Application</h3>
+              <p>
+                A mobile application designed to help parents identify 
+                potential diseases and health conditions in toddlers 
+                based on their symptoms. This was my first mobile application, 
+                developed as an individual project and successfully 
+                published on the Google Play Store.
+              </p>
+              <div class="tech-list">
+                <span class="tech">React Native</span>
+                <span class="tech">JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a href="https://play.google.com/store/search?q=telenursing+sdidtk&c=apps&hl=id" target="_blank">
+                  Go to Web ↗
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-image">
+              <img src="media/project/caready.png" alt="Caready Project" class="project-image-content"/>
+            </div>
+            <div class="project-content">
+              <div class="project-type grey">Auction Platform</div>
+              <h3>Caready</h3>
+              <p>
+                Developed an end-to-end online auction platform 
+                covering unit registration, inspection, verification, 
+                and online auction management. 
+                Contributed to the development and implementation 
+                of the platform as part of a software engineering team.
+              </p>
+              <div class="tech-list">
+                <span class="tech">Golang</span>
+                <span class="tech">React</span>
+                <span class="tech">JavaScript</span>
+                <span class="tech">MySQL</span>
+                <span class="tech">Redis</span>
+                <span class="tech">Microservice</span>
+                <span class="tech">Kubernetes</span>
+                <span class="tech">Kafka</span>
+                <span class="tech">GCP</span>
+              </div>
+              <div class="project-links">
+                <a href="https://caready.co.id/" target="_blank">
+                  Go to Web ↗
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-image">
+              <img src="media/project/tomazz.png" alt="Tomazz Project" class="project-image-content"/>
+            </div>
+            <div class="project-content">
+              <div class="project-type orange">E-commerce</div>
+              <h3>Tomazz</h3>
+              <p>
+                Developed an e-commerce-style marketplace 
+                that enables users to buy and sell businesses 
+                through a streamlined digital platform. 
+                The platform allows business owners to list 
+                their companies for sale while providing investors 
+                with access to trusted and verified investment opportunities.
+              </p>
+              <div class="tech-list">
+                <span class="tech">Golang</span>
+                <span class="tech">React</span>
+                <span class="tech">Next JS</span>
+                <span class="tech">JavaScript</span>
+                <span class="tech">PostgreSQL</span>
+                <span class="tech">Redis</span>
+                <span class="tech">Microservice</span>
+                <span class="tech">Kubernetes</span>
+                <span class="tech">Kafka</span>
+                <span class="tech">Alibaba Cloud</span>
+              </div>
+              <div class="project-links">
+                <a href="https://tomazz.co.id/" target="_blank">
+                  Go to Web ↗
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-image">
+              <img src="media/project/msl.png" alt="MSL Project" class="project-image-content"/>
+            </div>
+            <div class="project-content">
+              <div class="project-type grey">Auction Platform</div>
+              <h3>MSL</h3>
+              <p>
+                Developed an end-to-end online auction platform 
+                covering unit registration, inspection, verification, 
+                and online auction management. 
+                Contributed to the development and implementation 
+                of the platform as part of a software engineering team.
+              </p>
+              <div class="tech-list">
+                <span class="tech">Golang</span>
+                <span class="tech">React</span>
+                <span class="tech">JavaScript</span>
+                <span class="tech">PostgreSQL</span>
+                <span class="tech">Redis</span>
+                <span class="tech">Microservice</span>
+                <span class="tech">Kubernetes</span>
+                <span class="tech">Kafka</span>
+                <span class="tech">Alibaba</span>
+              </div>
+              <div class="project-links">
+                <a href="https://mslelang.co.id/" target="_blank">
+                  Go to Web ↗
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- =========================
+      CONTACT
+    ========================= -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="contact-content">
+          <div class="section-label">
+            05 — Contact
+          </div>
+          <h2>
+            Let's build something
+            <span style="color: var(--accent);">
+              great.
+            </span>
+          </h2>
+          <p>
+            Have a project, opportunity or interesting problem
+            you'd like to discuss? Feel free to reach out.
+          </p>
+          <a
+            href="https://www.linkedin.com/in/ageng-sulaksono-a04b841a3/"
+            class="btn btn-primary"
+          >
+            Get In Touch →
+          </a>
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/ageng-sulaksono-a04b841a3/" target="_blank">
+              LinkedIn
+            </a>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=agengs501@gmail.com&su=Hello%20Ageng&body=Hi%20Ageng%2C%0A%0AI%20would%20like%20to%20discuss%20a%20potential%20opportunity%20with%20you." target="_blank">
+              Email
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- =========================
+    FOOTER
+  ========================= -->
+  <footer>
+    <div class="container">
+        © 2026 Ageng Sulaksono.
+        Built with HTML & CSS.
+    </div>
+  </footer>
+<script src="about-slider.js"></script>
+</body>
 </html>
